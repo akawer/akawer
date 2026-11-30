@@ -1,42 +1,16 @@
-<h1 align="center">Hi, I'm Aaron Kawer</h1>
+### Aaron Kawer
 
-<p align="center">
-  <b>Senior Security Engineer</b><br/>
-  Detection Engineering · Offensive Security · AI Security<br/>
-  Ex-Microsoft Red Team
-</p>
+Security Engineer & Researcher based in San Francisco.
 
-<p align="center">
-  <a href="https://akawer.github.io/">Website</a> ·
-  <a href="https://linkedin.com/in/aaronkawer">LinkedIn</a> ·
-  <a href="https://instagram.com/aaronkawer">Photography</a>
-</p>
+Operating at the intersection of offensive tradecraft, distributed systems, and autonomous security engineering. Previously on Microsoft’s Red Team assessing Azure services, identity protocols, and distributed infrastructure; now architecting multi-agent investigation platforms and high-assurance defensive systems.
 
----
+**Focus**
+- **Offensive Research & Threat Modeling** — Attack surfaces, identity & authentication flows, and practical exploitability
+- **Autonomous Security Engineering** — Hierarchical multi-agent orchestration and runtime telemetry verification
+- **Systems & Resilience** — Distributed infrastructure, platform hardening, and production reliability
 
-I’m a security engineer focused on building practical security systems informed by real attacker behavior.
-
-I started my career as a Software Engineer at Microsoft before moving into Microsoft’s Red Team, where I worked on adversary-minded security assessments across large-scale services, applications, authentication flows, distributed systems, and protocols.
-
-Today, my work focuses on detection engineering, detection-as-code, threat hunting, telemetry quality, and high-signal detection design. I’m especially interested in building security tooling that helps teams reason through attack paths, close coverage gaps, and improve security operations.
-
-I also build practical AI security tooling where it can improve analyst productivity, knowledge retrieval, PR workflows, and detection development.
-
-### What I focus on
-
-<table>
-  <tr>
-    <td><b>Attacker-informed detection</b></td>
-    <td>Designing detections from realistic attack paths, telemetry gaps, and incident response needs.</td>
-  </tr>
-  <tr>
-    <td><b>Security engineering</b></td>
-    <td>Building maintainable detection-as-code workflows, internal tooling, and scalable security processes.</td>
-  </tr>
-  <tr>
-    <td><b>Offensive-to-defensive security</b></td>
-    <td>Using red team experience to improve detection coverage, secure code review, and practical defensive controls.</td>
-  </tr>
-</table>
-
-Outside of security, I enjoy photography and music.
+**Links**
+- Website & Notes: [aaronkawer.com](https://aaronkawer.com)
+- LinkedIn: [linkedin.com/in/aaronkawer](https://www.linkedin.com/in/aaronkawer/)
+- Photography: [Flickr](https://flic.kr/ps/2FAQGL)
+- PGP: `2176 4FDE 3251 5069 99A2 D35D E4D4 D691 E84F 6A0F` ([public key](https://aaronkawer.com/assets/pgp.asc))
